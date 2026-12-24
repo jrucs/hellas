@@ -1,0 +1,22 @@
+card:
+  id: "048"
+  name: "Trial by Ostraka"
+  element: Logos
+  base_type: Event
+  type: Spell
+  subtype: "Law"
+  cost: "2Φ"
+  text:
+    - "Destroy target Creature with attack 4 or greater."
+    - "\"No citizen may rise so high as to threaten the balance of the polis.\" — Aristotle"
+  source: "Aristotle, Politics, Book III"
+  prompt:
+    - "Use a 9:16 vertical full-bleed Tarot aspect ratio for the output image."
+    - "Model the exact artistic style on c. 480 BC Attic Red-Figure pottery (sources/art/10-douris-symposion-kylix-c480bc.jpg and 11-douris-athenian-school-kylix-c485bc.jpg)."
+    - "Full-bleed Vase-Wrap layout: weathered obsidian-black Attic ceramic glaze runs 100% edge-to-edge off the left and right sides with ZERO vertical side borders, ZERO tabletop background, ZERO drop shadow, and ZERO 3D tablet bevel."
+    - "Frame ONLY with three hand-painted terracotta-on-black horizontal pottery friezes: top lotus-bud & palmette band, middle Greek key meander divider, and bottom ray band."
+    - "Figures reserved in warm Attic orange-red terracotta clay with fine black relief-line brushwork and dilute honey-brown drapery folds; authentic archaic/early-classical Greek vase profile anatomy, zero modern comic shading."
+    - "Title upper left in archaic Greek-inspired capitals: Trial by Ostraka."
+    - "Cost lower left: 2Φ."
+    - "Type line lower right: Spell."
+    - "Miniature scene: Athenian jurors dropping bronze ballot discs into twin amphorae of acquittal and condemnation."

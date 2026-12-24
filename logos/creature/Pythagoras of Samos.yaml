@@ -1,0 +1,25 @@
+card:
+  id: "026"
+  name: "Pythagoras of Samos"
+  element: Logos
+  base_type: Object
+  type: Creature
+  subtype: "Legend — Mathematician"
+  cost: "2Φ"
+  attack: 1
+  defense: 2
+  combat: "1/2"
+  text:
+    - "Tap: Add Φ, or look at the top 2 cards of your deck and reorder them."
+    - "\"All things are ordered according to number and harmony.\" — Aristotle"
+  source: "Aristotle, Metaphysics"
+  prompt:
+    - "Use a 9:16 vertical full-bleed Tarot aspect ratio for the output image."
+    - "Model the exact artistic style on c. 480 BC Attic Red-Figure pottery (sources/art/10-douris-symposion-kylix-c480bc.jpg and 11-douris-athenian-school-kylix-c485bc.jpg)."
+    - "Full-bleed Vase-Wrap layout: weathered obsidian-black Attic ceramic glaze runs 100% edge-to-edge off the left and right sides with ZERO vertical side borders, ZERO tabletop background, ZERO drop shadow, and ZERO 3D tablet bevel."
+    - "Frame ONLY with three hand-painted terracotta-on-black horizontal pottery friezes: top lotus-bud & palmette band, middle Greek key meander divider, and bottom ray band."
+    - "Figures reserved in warm Attic orange-red terracotta clay with fine black relief-line brushwork and dilute honey-brown drapery folds; authentic archaic/early-classical Greek vase profile anatomy, zero modern comic shading."
+    - "Title upper left in archaic Greek-inspired capitals: Pythagoras of Samos."
+    - "Cost lower left: 2Φ."
+    - "Type line lower right: Creature — 1/2."
+    - "Miniature scene: Pythagoras kneeling beside a geometric right-triangle diagram and a seven-stringed lyre."

@@ -1,0 +1,22 @@
+card:
+  id: "104"
+  name: "Caves of Mount Nysa"
+  element: Pathos
+  base_type: Object
+  type: Realm
+  subtype: "Grotto"
+  cost: ""
+  text:
+    - "Tap: Add Ψ."
+    - "\"Hidden in the ivy-draped hollows of Nysa, the young god grew.\" — Homeric Hymn to Dionysus"
+  source: "Hesiod, Homeric Hymns"
+  prompt:
+    - "Use a 9:16 vertical full-bleed Tarot aspect ratio for the output image."
+    - "Model the exact artistic style on c. 450 BC Attic White-Ground Lekythos pottery (Achilles Painter tradition)."
+    - "Full-bleed Vase-Wrap layout: weathered bone-ivory kaolin ceramic slip with hairline pottery craquelure runs 100% edge-to-edge off the left and right sides with ZERO vertical side borders, ZERO tabletop background, ZERO drop shadow, and ZERO 3D tablet bevel."
+    - "Frame ONLY with three hand-painted charcoal-and-ochre horizontal pottery friezes: top lotus-bud & palmette band, middle Greek key meander divider, and bottom ray band."
+    - "Delicate charcoal-black and golden-ochre contour brushwork with flat matte mineral washes of wine-crimson and muted laurel-olive; authentic 5th-century BC Greek vase profile anatomy, zero modern comic shading."
+    - "Title upper left in archaic Greek-inspired capitals: Caves of Mount Nysa."
+    - "Lower left: leave blank (no cost for a Realm)."
+    - "Type line lower right: Realm."
+    - "Miniature scene: Vine-curtained mountain cave mouth tangled with wine-purple grape clusters and ivy tendrils."

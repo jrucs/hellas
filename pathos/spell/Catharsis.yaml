@@ -1,0 +1,22 @@
+card:
+  id: "147"
+  name: "Catharsis"
+  element: Pathos
+  base_type: Event
+  type: Spell
+  subtype: "Tragedy"
+  cost: "1Ψ"
+  text:
+    - "Sacrifice a Creature: Draw 2 cards and gain 2 life."
+    - "\"Through suffering comes understanding.\" — Aeschylus"
+  source: "Aeschylus, Agamemnon"
+  prompt:
+    - "Use a 9:16 vertical full-bleed Tarot aspect ratio for the output image."
+    - "Model the exact artistic style on c. 450 BC Attic White-Ground Lekythos pottery (Achilles Painter tradition)."
+    - "Full-bleed Vase-Wrap layout: weathered bone-ivory kaolin ceramic slip with hairline pottery craquelure runs 100% edge-to-edge off the left and right sides with ZERO vertical side borders, ZERO tabletop background, ZERO drop shadow, and ZERO 3D tablet bevel."
+    - "Frame ONLY with three hand-painted charcoal-and-ochre horizontal pottery friezes: top lotus-bud & palmette band, middle Greek key meander divider, and bottom ray band."
+    - "Delicate charcoal-black and golden-ochre contour brushwork with flat matte mineral washes of wine-crimson and muted laurel-olive; authentic 5th-century BC Greek vase profile anatomy, zero modern comic shading."
+    - "Title upper left in archaic Greek-inspired capitals: Catharsis."
+    - "Cost lower left: 1Ψ."
+    - "Type line lower right: Spell."
+    - "Miniature scene: Twin painted tragic and comic theater masks resting atop a laurel wreath and libation bowl."

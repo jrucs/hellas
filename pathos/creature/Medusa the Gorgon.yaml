@@ -1,0 +1,25 @@
+card:
+  id: "126"
+  name: "Medusa the Gorgon"
+  element: Pathos
+  base_type: Object
+  type: Creature
+  subtype: "Legend — Monster"
+  cost: "3ΨΨ"
+  attack: 3
+  defense: 3
+  combat: "3/3"
+  text:
+    - "Any Creature that blocks or is blocked by Medusa is destroyed at end of combat."
+    - "\"Serpent-haired Gorgon whose gaze turns living flesh to stone.\" — Hesiod"
+  source: "Hesiod, Theogony"
+  prompt:
+    - "Use a 9:16 vertical full-bleed Tarot aspect ratio for the output image."
+    - "Model the exact artistic style on c. 450 BC Attic White-Ground Lekythos pottery (Achilles Painter tradition)."
+    - "Full-bleed Vase-Wrap layout: weathered bone-ivory kaolin ceramic slip with hairline pottery craquelure runs 100% edge-to-edge off the left and right sides with ZERO vertical side borders, ZERO tabletop background, ZERO drop shadow, and ZERO 3D tablet bevel."
+    - "Frame ONLY with three hand-painted charcoal-and-ochre horizontal pottery friezes: top lotus-bud & palmette band, middle Greek key meander divider, and bottom ray band."
+    - "Delicate charcoal-black and golden-ochre contour brushwork with flat matte mineral washes of wine-crimson and muted laurel-olive; authentic 5th-century BC Greek vase profile anatomy, zero modern comic shading."
+    - "Title upper left in archaic Greek-inspired capitals: Medusa the Gorgon."
+    - "Cost lower left: 3ΨΨ."
+    - "Type line lower right: Creature — 3/3."
+    - "Miniature scene: Archaic winged Gorgon Medusa in running-kneel pose with coiling serpent hair and wide staring eyes."

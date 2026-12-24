@@ -1,0 +1,22 @@
+card:
+  id: "042"
+  name: "Allegory of the Cave"
+  element: Logos
+  base_type: Event
+  type: Spell
+  subtype: "Philosophy"
+  cost: "2ΦΦ"
+  text:
+    - "Look at target opponent's hand, choose a non-Realm card, and put it on the bottom of their deck."
+    - "\"They see only their own shadows cast by the fire upon the cave wall.\" — Plato"
+  source: "Plato, Republic, Book VII"
+  prompt:
+    - "Use a 9:16 vertical full-bleed Tarot aspect ratio for the output image."
+    - "Model the exact artistic style on c. 480 BC Attic Red-Figure pottery (sources/art/10-douris-symposion-kylix-c480bc.jpg and 11-douris-athenian-school-kylix-c485bc.jpg)."
+    - "Full-bleed Vase-Wrap layout: weathered obsidian-black Attic ceramic glaze runs 100% edge-to-edge off the left and right sides with ZERO vertical side borders, ZERO tabletop background, ZERO drop shadow, and ZERO 3D tablet bevel."
+    - "Frame ONLY with three hand-painted terracotta-on-black horizontal pottery friezes: top lotus-bud & palmette band, middle Greek key meander divider, and bottom ray band."
+    - "Figures reserved in warm Attic orange-red terracotta clay with fine black relief-line brushwork and dilute honey-brown drapery folds; authentic archaic/early-classical Greek vase profile anatomy, zero modern comic shading."
+    - "Title upper left in archaic Greek-inspired capitals: Allegory of the Cave."
+    - "Cost lower left: 2ΦΦ."
+    - "Type line lower right: Spell."
+    - "Miniature scene: Chained figures seated before a cavern wall watching stylized shadow puppets cast by a fire behind a low parapet."

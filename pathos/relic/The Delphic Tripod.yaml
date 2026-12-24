@@ -1,0 +1,22 @@
+card:
+  id: "136"
+  name: "The Delphic Tripod"
+  element: Pathos
+  base_type: Object
+  type: Relic
+  subtype: "Oracle"
+  cost: "2Ψ"
+  text:
+    - "Tap, pay 1 life: Look at the top 3 cards of any deck, put one into its owner's discard, and reorder the rest."
+    - "\"Above the cleft of earth stood the golden tripod of Apollo.\" — Herodotus"
+  source: "Herodotus, Histories"
+  prompt:
+    - "Use a 9:16 vertical full-bleed Tarot aspect ratio for the output image."
+    - "Model the exact artistic style on c. 450 BC Attic White-Ground Lekythos pottery (Achilles Painter tradition)."
+    - "Full-bleed Vase-Wrap layout: weathered bone-ivory kaolin ceramic slip with hairline pottery craquelure runs 100% edge-to-edge off the left and right sides with ZERO vertical side borders, ZERO tabletop background, ZERO drop shadow, and ZERO 3D tablet bevel."
+    - "Frame ONLY with three hand-painted charcoal-and-ochre horizontal pottery friezes: top lotus-bud & palmette band, middle Greek key meander divider, and bottom ray band."
+    - "Delicate charcoal-black and golden-ochre contour brushwork with flat matte mineral washes of wine-crimson and muted laurel-olive; authentic 5th-century BC Greek vase profile anatomy, zero modern comic shading."
+    - "Title upper left in archaic Greek-inspired capitals: The Delphic Tripod."
+    - "Cost lower left: 2Ψ."
+    - "Type line lower right: Relic."
+    - "Miniature scene: Tall ornate three-legged bronze Delphic tripod cauldron wreathed with laurel leaves and curling incense smoke."

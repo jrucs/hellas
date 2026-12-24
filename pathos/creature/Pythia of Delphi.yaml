@@ -1,0 +1,25 @@
+card:
+  id: "117"
+  name: "Pythia of Delphi"
+  element: Pathos
+  base_type: Object
+  type: Creature
+  subtype: "Legend — Oracle"
+  cost: "2ΨΨ"
+  attack: 1
+  defense: 2
+  combat: "1/2"
+  text:
+    - "Tap, pay 1 life: Look at the top 3 cards of any deck and reorder them. Name a card; if played before your next turn, its controller loses 2 life."
+    - "\"Know thyself.\" — Temple of Apollo at Delphi"
+  source: "Herodotus, Histories, Book I"
+  prompt:
+    - "Use a 9:16 vertical full-bleed Tarot aspect ratio for the output image."
+    - "Model the exact artistic style on c. 450 BC Attic White-Ground Lekythos pottery (Achilles Painter tradition)."
+    - "Full-bleed Vase-Wrap layout: weathered bone-ivory kaolin ceramic slip with hairline pottery craquelure runs 100% edge-to-edge off the left and right sides with ZERO vertical side borders, ZERO tabletop background, ZERO drop shadow, and ZERO 3D tablet bevel."
+    - "Frame ONLY with three hand-painted charcoal-and-ochre horizontal pottery friezes: top lotus-bud & palmette band, middle Greek key meander divider, and bottom ray band."
+    - "Delicate charcoal-black and golden-ochre contour brushwork with flat matte mineral washes of wine-crimson and muted laurel-olive; authentic 5th-century BC Greek vase profile anatomy, zero modern comic shading."
+    - "Title upper left in archaic Greek-inspired capitals: Pythia of Delphi."
+    - "Cost lower left: 2ΨΨ."
+    - "Type line lower right: Creature — 1/2."
+    - "Miniature scene: The Pythia seated in strict profile atop a tall bronze tripod holding a laurel sprig and shallow phiale, with curls of temple smoke rising from a fissure between two Doric columns."

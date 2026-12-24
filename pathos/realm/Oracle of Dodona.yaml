@@ -1,0 +1,22 @@
+card:
+  id: "114"
+  name: "Oracle of Dodona"
+  element: Pathos
+  base_type: Object
+  type: Realm
+  subtype: "Oracle"
+  cost: ""
+  text:
+    - "Tap: Add Ψ."
+    - "\"From the rustling leaves of the ancient oak spoke the will of Zeus.\" — Herodotus"
+  source: "Herodotus, Histories, Book II"
+  prompt:
+    - "Use a 9:16 vertical full-bleed Tarot aspect ratio for the output image."
+    - "Model the exact artistic style on c. 450 BC Attic White-Ground Lekythos pottery (Achilles Painter tradition)."
+    - "Full-bleed Vase-Wrap layout: weathered bone-ivory kaolin ceramic slip with hairline pottery craquelure runs 100% edge-to-edge off the left and right sides with ZERO vertical side borders, ZERO tabletop background, ZERO drop shadow, and ZERO 3D tablet bevel."
+    - "Frame ONLY with three hand-painted charcoal-and-ochre horizontal pottery friezes: top lotus-bud & palmette band, middle Greek key meander divider, and bottom ray band."
+    - "Delicate charcoal-black and golden-ochre contour brushwork with flat matte mineral washes of wine-crimson and muted laurel-olive; authentic 5th-century BC Greek vase profile anatomy, zero modern comic shading."
+    - "Title upper left in archaic Greek-inspired capitals: Oracle of Dodona."
+    - "Lower left: leave blank (no cost for a Realm)."
+    - "Type line lower right: Realm."
+    - "Miniature scene: Great gnarled sacred oak tree hung with small bronze cauldrons and doves perched in its branches."

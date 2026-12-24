@@ -1,0 +1,25 @@
+card:
+  id: "123"
+  name: "Tiresias the Blind Seer"
+  element: Pathos
+  base_type: Object
+  type: Creature
+  subtype: "Legend — Prophet"
+  cost: "2Ψ"
+  attack: 1
+  defense: 3
+  combat: "1/3"
+  text:
+    - "Play with the top card of every deck revealed. Tap: Swap the top cards of any two decks."
+    - "\"How dreadful is knowledge when it brings no profit to the wise.\" — Sophocles"
+  source: "Sophocles, Oedipus the King"
+  prompt:
+    - "Use a 9:16 vertical full-bleed Tarot aspect ratio for the output image."
+    - "Model the exact artistic style on c. 450 BC Attic White-Ground Lekythos pottery (Achilles Painter tradition)."
+    - "Full-bleed Vase-Wrap layout: weathered bone-ivory kaolin ceramic slip with hairline pottery craquelure runs 100% edge-to-edge off the left and right sides with ZERO vertical side borders, ZERO tabletop background, ZERO drop shadow, and ZERO 3D tablet bevel."
+    - "Frame ONLY with three hand-painted charcoal-and-ochre horizontal pottery friezes: top lotus-bud & palmette band, middle Greek key meander divider, and bottom ray band."
+    - "Delicate charcoal-black and golden-ochre contour brushwork with flat matte mineral washes of wine-crimson and muted laurel-olive; authentic 5th-century BC Greek vase profile anatomy, zero modern comic shading."
+    - "Title upper left in archaic Greek-inspired capitals: Tiresias the Blind Seer."
+    - "Cost lower left: 2Ψ."
+    - "Type line lower right: Creature — 1/3."
+    - "Miniature scene: Blind white-haired Tiresias leaning on a long wooden staff, guided by a small bird perched near his shoulder."

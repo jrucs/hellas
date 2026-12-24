@@ -1,0 +1,22 @@
+card:
+  id: "007"
+  name: "The Acropolis"
+  element: Logos
+  base_type: Object
+  type: Realm
+  subtype: "Citadel"
+  cost: ""
+  text:
+    - "Tap: Add Φ."
+    - "\"Athens is the school of Hellas.\" — Pericles"
+  source: "Thucydides, Peloponnesian War, Book II"
+  prompt:
+    - "Use a 9:16 vertical full-bleed Tarot aspect ratio for the output image."
+    - "Model the exact artistic style on c. 480 BC Attic Red-Figure pottery (sources/art/10-douris-symposion-kylix-c480bc.jpg and 11-douris-athenian-school-kylix-c485bc.jpg)."
+    - "Full-bleed Vase-Wrap layout: weathered obsidian-black Attic ceramic glaze runs 100% edge-to-edge off the left and right sides with ZERO vertical side borders, ZERO tabletop background, ZERO drop shadow, and ZERO 3D tablet bevel."
+    - "Frame ONLY with three hand-painted terracotta-on-black horizontal pottery friezes: top lotus-bud & palmette band, middle Greek key meander divider, and bottom ray band."
+    - "Figures reserved in warm Attic orange-red terracotta clay with fine black relief-line brushwork and dilute honey-brown drapery folds; authentic archaic/early-classical Greek vase profile anatomy, zero modern comic shading."
+    - "Title upper left in archaic Greek-inspired capitals: The Acropolis."
+    - "Lower left: leave blank (no cost for a Realm)."
+    - "Type line lower right: Realm."
+    - "Miniature scene: Steep sacred rock of the Acropolis crowned with Doric temple pediments and the towering bronze spear of Athena."

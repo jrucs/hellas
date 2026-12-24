@@ -1,0 +1,25 @@
+card:
+  id: "118"
+  name: "Dionysus, Twice-Born"
+  element: Pathos
+  base_type: Object
+  type: Creature
+  subtype: "Legend — Deity"
+  cost: "4ΨΨ"
+  attack: 4
+  defense: 4
+  combat: "4/4"
+  text:
+    - "Whenever any player discards a card or pays life on their turn, draw a card or deal 1 damage to any target."
+    - "\"I am the god of the vine, of the mask, and of the unbound heart.\" — Homeric Hymn"
+  source: "Hesiod, Homeric Hymns"
+  prompt:
+    - "Use a 9:16 vertical full-bleed Tarot aspect ratio for the output image."
+    - "Model the exact artistic style on c. 450 BC Attic White-Ground Lekythos pottery (Achilles Painter tradition)."
+    - "Full-bleed Vase-Wrap layout: weathered bone-ivory kaolin ceramic slip with hairline pottery craquelure runs 100% edge-to-edge off the left and right sides with ZERO vertical side borders, ZERO tabletop background, ZERO drop shadow, and ZERO 3D tablet bevel."
+    - "Frame ONLY with three hand-painted charcoal-and-ochre horizontal pottery friezes: top lotus-bud & palmette band, middle Greek key meander divider, and bottom ray band."
+    - "Delicate charcoal-black and golden-ochre contour brushwork with flat matte mineral washes of wine-crimson and muted laurel-olive; authentic 5th-century BC Greek vase profile anatomy, zero modern comic shading."
+    - "Title upper left in archaic Greek-inspired capitals: Dionysus, Twice-Born."
+    - "Cost lower left: 4ΨΨ."
+    - "Type line lower right: Creature — 4/4."
+    - "Miniature scene: Bearded ivy-crowned Dionysus in flowing wine-crimson robe holding a tall kantharos wine cup and pine-cone thyrsus staff."

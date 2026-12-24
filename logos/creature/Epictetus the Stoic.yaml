@@ -1,0 +1,25 @@
+card:
+  id: "024"
+  name: "Epictetus the Stoic"
+  element: Logos
+  base_type: Object
+  type: Creature
+  subtype: "Legend — Philosopher"
+  cost: "1Φ"
+  attack: 1
+  defense: 3
+  combat: "1/3"
+  text:
+    - "Prevent the first 1 damage that would be dealt to you each turn."
+    - "\"Some things are in our control and others not.\" — Epictetus"
+  source: "Epictetus, Enchiridion"
+  prompt:
+    - "Use a 9:16 vertical full-bleed Tarot aspect ratio for the output image."
+    - "Model the exact artistic style on c. 480 BC Attic Red-Figure pottery (sources/art/10-douris-symposion-kylix-c480bc.jpg and 11-douris-athenian-school-kylix-c485bc.jpg)."
+    - "Full-bleed Vase-Wrap layout: weathered obsidian-black Attic ceramic glaze runs 100% edge-to-edge off the left and right sides with ZERO vertical side borders, ZERO tabletop background, ZERO drop shadow, and ZERO 3D tablet bevel."
+    - "Frame ONLY with three hand-painted terracotta-on-black horizontal pottery friezes: top lotus-bud & palmette band, middle Greek key meander divider, and bottom ray band."
+    - "Figures reserved in warm Attic orange-red terracotta clay with fine black relief-line brushwork and dilute honey-brown drapery folds; authentic archaic/early-classical Greek vase profile anatomy, zero modern comic shading."
+    - "Title upper left in archaic Greek-inspired capitals: Epictetus the Stoic."
+    - "Cost lower left: 1Φ."
+    - "Type line lower right: Creature — 1/3."
+    - "Miniature scene: Epictetus seated calmly on a simple wooden stool with a walking staff and earthenware lamp, teaching a circle of listeners."

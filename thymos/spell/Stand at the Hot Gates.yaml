@@ -1,0 +1,22 @@
+card:
+  id: "090"
+  name: "Stand at the Hot Gates"
+  element: Thymos
+  base_type: Event
+  type: Spell
+  subtype: "Tactic"
+  cost: "2Λ"
+  text:
+    - "Creatures you control get +0/+3 and don't tap while blocking this turn. If none of your Creatures die this turn, gain 1 Arete."
+    - "\"They defended themselves with swords, and when those broke, with hands and teeth.\" — Herodotus"
+  source: "Herodotus, Histories, Book VII"
+  prompt:
+    - "Use a 9:16 vertical full-bleed Tarot aspect ratio for the output image."
+    - "Model the exact artistic style on c. 540–650 BC Archaic Black-Figure pottery (sources/art/03-exekias-achilles-ajax-dice-c540bc.jpg and 02-chigi-vase-hoplite-phalanx-c650bc.jpg)."
+    - "Full-bleed Vase-Wrap layout: mottled fired Attic terracotta-ochre clay runs 100% edge-to-edge off the left and right sides with ZERO vertical side borders, ZERO tabletop background, ZERO drop shadow, and ZERO 3D tablet bevel."
+    - "Frame ONLY with three hand-painted black-on-terracotta horizontal pottery friezes: top lotus-bud & palmette band, middle Greek key meander divider, and bottom ray band."
+    - "Bold jet-black silhouette figures with finely incised clay-colored interior armor and cloak lines plus muted Spartan crimson-red (miltos) accents; authentic archaic Greek vase profile anatomy, zero modern comic shading."
+    - "Title upper left in archaic Greek-inspired capitals: Stand at the Hot Gates."
+    - "Cost lower left: 2Λ."
+    - "Type line lower right: Spell."
+    - "Miniature scene: Wall of overlapping Spartan shields and leveled spears holding firm against a wave of incoming arrows."

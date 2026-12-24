@@ -1,0 +1,25 @@
+card:
+  id: "129"
+  name: "Siren of the Rocks"
+  element: Pathos
+  base_type: Object
+  type: Creature
+  subtype: "Monster"
+  cost: "2Ψ"
+  attack: 2
+  defense: 1
+  combat: "2/1"
+  text:
+    - "Tap: Target opposing Creature must attack during its controller's next turn if able."
+    - "\"Come hither, renowned Odysseus, and hear our song.\" — Homer"
+  source: "Homer, Odyssey, Book XII"
+  prompt:
+    - "Use a 9:16 vertical full-bleed Tarot aspect ratio for the output image."
+    - "Model the exact artistic style on c. 450 BC Attic White-Ground Lekythos pottery (Achilles Painter tradition)."
+    - "Full-bleed Vase-Wrap layout: weathered bone-ivory kaolin ceramic slip with hairline pottery craquelure runs 100% edge-to-edge off the left and right sides with ZERO vertical side borders, ZERO tabletop background, ZERO drop shadow, and ZERO 3D tablet bevel."
+    - "Frame ONLY with three hand-painted charcoal-and-ochre horizontal pottery friezes: top lotus-bud & palmette band, middle Greek key meander divider, and bottom ray band."
+    - "Delicate charcoal-black and golden-ochre contour brushwork with flat matte mineral washes of wine-crimson and muted laurel-olive; authentic 5th-century BC Greek vase profile anatomy, zero modern comic shading."
+    - "Title upper left in archaic Greek-inspired capitals: Siren of the Rocks."
+    - "Cost lower left: 2Ψ."
+    - "Type line lower right: Creature — 2/1."
+    - "Miniature scene: Winged bird-bodied Siren with a woman's profile playing a double-flute atop a wave-lashed rock."

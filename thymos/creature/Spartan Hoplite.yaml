@@ -1,0 +1,25 @@
+card:
+  id: "079"
+  name: "Spartan Hoplite"
+  element: Thymos
+  base_type: Object
+  type: Creature
+  subtype: "Hoplite"
+  cost: "1Λ"
+  attack: 2
+  defense: 2
+  combat: "2/2"
+  text:
+    - "Phalanx — Gets +0/+1 while attacking or blocking alongside another Creature."
+    - "\"Each man guards the right side of the comrade beside him.\" — Thucydides"
+  source: "Thucydides, Peloponnesian War, Book V"
+  prompt:
+    - "Use a 9:16 vertical full-bleed Tarot aspect ratio for the output image."
+    - "Model the exact artistic style on c. 540–650 BC Archaic Black-Figure pottery (sources/art/03-exekias-achilles-ajax-dice-c540bc.jpg and 02-chigi-vase-hoplite-phalanx-c650bc.jpg)."
+    - "Full-bleed Vase-Wrap layout: mottled fired Attic terracotta-ochre clay runs 100% edge-to-edge off the left and right sides with ZERO vertical side borders, ZERO tabletop background, ZERO drop shadow, and ZERO 3D tablet bevel."
+    - "Frame ONLY with three hand-painted black-on-terracotta horizontal pottery friezes: top lotus-bud & palmette band, middle Greek key meander divider, and bottom ray band."
+    - "Bold jet-black silhouette figures with finely incised clay-colored interior armor and cloak lines plus muted Spartan crimson-red (miltos) accents; authentic archaic Greek vase profile anatomy, zero modern comic shading."
+    - "Title upper left in archaic Greek-inspired capitals: Spartan Hoplite."
+    - "Cost lower left: 1Λ."
+    - "Type line lower right: Creature — 2/2."
+    - "Miniature scene: Single Spartan hoplite advancing in profile with Corinthian helmet, crimson cloak, spear, and Lambda shield."

@@ -1,0 +1,22 @@
+card:
+  id: "037"
+  name: "The Aegis of Athena"
+  element: Logos
+  base_type: Object
+  type: Relic
+  subtype: "Armor"
+  cost: "3Φ"
+  text:
+    - "Target Creature you control gets +1/+3 and cannot be targeted by opposing Spells."
+    - "\"Around her shoulders she cast the tasseled aegis, terrible and indestructible.\" — Homer"
+  source: "Homer, Iliad, Book V"
+  prompt:
+    - "Use a 9:16 vertical full-bleed Tarot aspect ratio for the output image."
+    - "Model the exact artistic style on c. 480 BC Attic Red-Figure pottery (sources/art/10-douris-symposion-kylix-c480bc.jpg and 11-douris-athenian-school-kylix-c485bc.jpg)."
+    - "Full-bleed Vase-Wrap layout: weathered obsidian-black Attic ceramic glaze runs 100% edge-to-edge off the left and right sides with ZERO vertical side borders, ZERO tabletop background, ZERO drop shadow, and ZERO 3D tablet bevel."
+    - "Frame ONLY with three hand-painted terracotta-on-black horizontal pottery friezes: top lotus-bud & palmette band, middle Greek key meander divider, and bottom ray band."
+    - "Figures reserved in warm Attic orange-red terracotta clay with fine black relief-line brushwork and dilute honey-brown drapery folds; authentic archaic/early-classical Greek vase profile anatomy, zero modern comic shading."
+    - "Title upper left in archaic Greek-inspired capitals: The Aegis of Athena."
+    - "Cost lower left: 3Φ."
+    - "Type line lower right: Relic."
+    - "Miniature scene: Ceremonial serpent-fringed bronze aegis breastplate bearing the stylized archaic Gorgon mask at its center."

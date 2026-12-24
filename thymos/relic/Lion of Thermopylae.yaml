@@ -1,0 +1,22 @@
+card:
+  id: "089"
+  name: "Lion of Thermopylae"
+  element: Thymos
+  base_type: Object
+  type: Relic
+  subtype: "Monument"
+  cost: "2Λ"
+  text:
+    - "Whenever a Creature you control dies in combat, gain 1 Arete."
+    - "\"Over the mound where Leonidas fell stands a lion carved of stone.\" — Herodotus"
+  source: "Herodotus, Histories, Book VII"
+  prompt:
+    - "Use a 9:16 vertical full-bleed Tarot aspect ratio for the output image."
+    - "Model the exact artistic style on c. 540–650 BC Archaic Black-Figure pottery (sources/art/03-exekias-achilles-ajax-dice-c540bc.jpg and 02-chigi-vase-hoplite-phalanx-c650bc.jpg)."
+    - "Full-bleed Vase-Wrap layout: mottled fired Attic terracotta-ochre clay runs 100% edge-to-edge off the left and right sides with ZERO vertical side borders, ZERO tabletop background, ZERO drop shadow, and ZERO 3D tablet bevel."
+    - "Frame ONLY with three hand-painted black-on-terracotta horizontal pottery friezes: top lotus-bud & palmette band, middle Greek key meander divider, and bottom ray band."
+    - "Bold jet-black silhouette figures with finely incised clay-colored interior armor and cloak lines plus muted Spartan crimson-red (miltos) accents; authentic archaic Greek vase profile anatomy, zero modern comic shading."
+    - "Title upper left in archaic Greek-inspired capitals: Lion of Thermopylae."
+    - "Cost lower left: 2Λ."
+    - "Type line lower right: Relic."
+    - "Miniature scene: Archaic crouching stone lion monument atop a rocky hillock overlooking the Hot Gates."

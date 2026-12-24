@@ -1,0 +1,25 @@
+card:
+  id: "031"
+  name: "Hypatia of Alexandria"
+  element: Logos
+  base_type: Object
+  type: Creature
+  subtype: "Legend — Philosopher"
+  cost: "3Φ"
+  attack: 2
+  defense: 3
+  combat: "2/3"
+  text:
+    - "Whenever you play a Spell, gain 1 Arete or draw a card and discard a card."
+    - "\"Reserve your right to think, for even to think wrongly is better than not to think at all.\" — Tradition"
+  source: "Classical Tradition"
+  prompt:
+    - "Use a 9:16 vertical full-bleed Tarot aspect ratio for the output image."
+    - "Model the exact artistic style on c. 480 BC Attic Red-Figure pottery (sources/art/10-douris-symposion-kylix-c480bc.jpg and 11-douris-athenian-school-kylix-c485bc.jpg)."
+    - "Full-bleed Vase-Wrap layout: weathered obsidian-black Attic ceramic glaze runs 100% edge-to-edge off the left and right sides with ZERO vertical side borders, ZERO tabletop background, ZERO drop shadow, and ZERO 3D tablet bevel."
+    - "Frame ONLY with three hand-painted terracotta-on-black horizontal pottery friezes: top lotus-bud & palmette band, middle Greek key meander divider, and bottom ray band."
+    - "Figures reserved in warm Attic orange-red terracotta clay with fine black relief-line brushwork and dilute honey-brown drapery folds; authentic archaic/early-classical Greek vase profile anatomy, zero modern comic shading."
+    - "Title upper left in archaic Greek-inspired capitals: Hypatia of Alexandria."
+    - "Cost lower left: 3Φ."
+    - "Type line lower right: Creature — 2/3."
+    - "Miniature scene: Robed scholar Hypatia holding a bronze planisphere astrolabe and scroll beneath tall Ionic library columns."

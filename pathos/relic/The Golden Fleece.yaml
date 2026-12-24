@@ -1,0 +1,22 @@
+card:
+  id: "139"
+  name: "The Golden Fleece"
+  element: Pathos
+  base_type: Object
+  type: Relic
+  subtype: "Treasure"
+  cost: "3Ψ"
+  text:
+    - "Whenever a Creature you control deals combat damage to a player, gain 1 Arete and 1 life."
+    - "\"Hung upon the sacred oak of Ares in distant Colchis.\" — Hesiod"
+  source: "Classical Myth"
+  prompt:
+    - "Use a 9:16 vertical full-bleed Tarot aspect ratio for the output image."
+    - "Model the exact artistic style on c. 450 BC Attic White-Ground Lekythos pottery (Achilles Painter tradition)."
+    - "Full-bleed Vase-Wrap layout: weathered bone-ivory kaolin ceramic slip with hairline pottery craquelure runs 100% edge-to-edge off the left and right sides with ZERO vertical side borders, ZERO tabletop background, ZERO drop shadow, and ZERO 3D tablet bevel."
+    - "Frame ONLY with three hand-painted charcoal-and-ochre horizontal pottery friezes: top lotus-bud & palmette band, middle Greek key meander divider, and bottom ray band."
+    - "Delicate charcoal-black and golden-ochre contour brushwork with flat matte mineral washes of wine-crimson and muted laurel-olive; authentic 5th-century BC Greek vase profile anatomy, zero modern comic shading."
+    - "Title upper left in archaic Greek-inspired capitals: The Golden Fleece."
+    - "Cost lower left: 3Ψ."
+    - "Type line lower right: Relic."
+    - "Miniature scene: Radiant golden ram's fleece draped over the boughs of a gnarled sacred oak tree."

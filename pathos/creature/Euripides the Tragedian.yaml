@@ -1,0 +1,25 @@
+card:
+  id: "133"
+  name: "Euripides the Tragedian"
+  element: Pathos
+  base_type: Object
+  type: Creature
+  subtype: "Legend — Poet"
+  cost: "2Ψ"
+  attack: 1
+  defense: 3
+  combat: "1/3"
+  text:
+    - "Whenever a Creature you control dies from Hubris or sacrifice, draw a card."
+    - "\"Whom the gods would destroy, they first make mad.\" — Classical Proverb"
+  source: "Classical Tragedy"
+  prompt:
+    - "Use a 9:16 vertical full-bleed Tarot aspect ratio for the output image."
+    - "Model the exact artistic style on c. 450 BC Attic White-Ground Lekythos pottery (Achilles Painter tradition)."
+    - "Full-bleed Vase-Wrap layout: weathered bone-ivory kaolin ceramic slip with hairline pottery craquelure runs 100% edge-to-edge off the left and right sides with ZERO vertical side borders, ZERO tabletop background, ZERO drop shadow, and ZERO 3D tablet bevel."
+    - "Frame ONLY with three hand-painted charcoal-and-ochre horizontal pottery friezes: top lotus-bud & palmette band, middle Greek key meander divider, and bottom ray band."
+    - "Delicate charcoal-black and golden-ochre contour brushwork with flat matte mineral washes of wine-crimson and muted laurel-olive; authentic 5th-century BC Greek vase profile anatomy, zero modern comic shading."
+    - "Title upper left in archaic Greek-inspired capitals: Euripides the Tragedian."
+    - "Cost lower left: 2Ψ."
+    - "Type line lower right: Creature — 1/3."
+    - "Miniature scene: Thoughtful playwright Euripides holding a tragic theater mask and rolled papyrus script."
