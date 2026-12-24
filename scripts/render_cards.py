@@ -105,7 +105,9 @@ def build_prompt(card: dict) -> str:
         "palmette band along the very top edge, a horizontal Greek key meander band dividing the central scene from the "
         "lower text zone, and a narrow horizontal ray band along the very bottom edge. "
         "Use the attached museum pottery images ONLY for authentic ceramic texture, glaze brushwork, and archaic Greek "
-        "profile proportions — do NOT copy unrelated figures, animals, or objects from the references. "
+        "profile proportions — do NOT copy unrelated figures, animals, objects, or floating background Greek letters/dipinti from the references. "
+        "Keep the outer perimeter 100% flat full-bleed with NO chipped card edge border or dark vignette. "
+        "Use archaic Greek capitals ONLY for the card title at upper left; render the lower rules text and italicized flavor quote in clean, crisp, highly legible mixed-case classical serif lettering. "
         "Spell every word accurately and legibly."
     )
 
