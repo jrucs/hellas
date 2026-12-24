@@ -5,7 +5,18 @@ It is Classical Greece. Command **Logos**, **Thymos**, or **Pathos** — the thr
 ## Format
 
 * **150 unique cards** split into **three 50-card decks** (`Logos`, `Thymos`, `Pathos`)
-* **10-card starting hand**, **10 starting life** (standard JRUCS rules)
+* **10-card starting hand**, **10 starting life** (playable 1v1 or 3-player free-for-all)
+
+## Win Conditions
+
+1. **Conquest *(0 Life)*:** Drop opposing players to 0 life through combat, burn, or lockouts.
+2. **Arete *(10 Glory)*:** Earn **Arete** counters by winning heroic fights, resolving Great Works, winning Dialectic debates, or fulfilling prophecies. First to **10 Arete** wins the *Agon*.
+
+## Signature Keywords
+
+* **Dialectic (`Logos Φ`):** Forces an opponent to choose between two disadvantages.
+* **Phalanx (`Thymos Λ`):** Combat bonus while attacking or blocking alongside another Creature.
+* **Hubris (`Pathos Ψ`):** Under-costed power paired with a tragic flaw or Nemesis cost.
 
 ## Card Types
 
